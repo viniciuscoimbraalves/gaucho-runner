@@ -1,5 +1,5 @@
 /*
- * Pampa Runner
+ * Gaúcho Runner
  * ---------------------------------
  * Clone do jogo do dinossauro do Chrome: um gaúcho montado num cavalo
  * atravessa o campo pulando cactos e desviando de quero-queros.
@@ -37,7 +37,7 @@
     ? window.MUNICIPIOS
     : ['Acegua'];
   const UI_FONT = 'Consolas, "Lucida Console", "SFMono-Regular", Menlo, "Courier New", monospace';
-  const GAME_NAME = 'PAMPA RUNNER';
+  const GAME_NAME = 'GAÚCHO RUNNER';
   const CONTACT_EMAIL = 'contato@viniciuscoimbra.com';
 
   const CFG = {
