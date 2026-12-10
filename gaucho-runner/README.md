@@ -6,12 +6,14 @@ e desviando de capim, pedras, arbustos, cercas e quero-queros.
 
 Canvas puro, sem dependências, sem build. Abra o `index.html` e jogue.
 
-A imagem que guiou o visual está em `referencia.jpg`.
-
 ## O que veio da referência
 
-- **Personagem:** o sprite vem da primeira imagem (`referencia.jpg`) e a
-  **animação do galope usa os 8 quadros da folha `galope-referencia.jpg`**: os quadros foram
+Os desenhos foram extraídos de três folhas de imagem usadas como guia visual
+durante o desenvolvimento (não são carregadas pelo jogo — os sprites vivem
+embutidos em `game.js` como `data:image/png;base64`).
+
+- **Personagem:** o sprite do cavaleiro vem da imagem base, e a
+  **animação do galope usa os 8 quadros de uma folha de referência**: os quadros foram
   recortados, alinhados pelo chapéu e pelo chão, e entram no jogo como estão
   (1 bit, fundo transparente, tinta adaptada ao dia/noite). Assim o movimento é
   exatamente o da referência de galope.
@@ -23,7 +25,7 @@ A imagem que guiou o visual está em `referencia.jpg`.
 - **Chão** com linha fina e risquinhos espalhados.
 - **Obstáculos do pampa:** capim (1 a 3 tufos), pedra, arbusto espinhoso e cerca
   de madeira com mourões vazados e travessas duplas.
-- **Quero-quero:** 4 quadros da folha `quero-referencia.jpg` (asas em 4 posições), recortados, alinhados pelo bico, espelhados para voar para a esquerda e tingidos com a paleta. Mantém crista, bico fino, asa pontuda e pernas longas.
+- **Quero-quero:** 4 quadros de uma folha de referência (asas em 4 posições), recortados, alinhados pelo bico, espelhados para voar para a esquerda e tingidos com a paleta. Mantém crista, bico fino, asa pontuda e pernas longas.
 
 ## Aspecto pixel
 
@@ -122,9 +124,6 @@ gaucho-runner/
 ├── style.css       # página sem margens, sem moldura, com upscale pixelado
 ├── game.js         # jogo inteiro (lógica, desenho, paleta, fonte, áudio)
 ├── municipios.js   # 497 municípios do RS em ordem alfabética (do .xlsx)
-├── referencia.jpg  # imagem usada como guia visual
-├── galope-referencia.jpg  # folha com os quadros do galope
-├── quero-referencia.jpg   # folha com os quadros do quero-quero
 └── README.md
 ```
 
