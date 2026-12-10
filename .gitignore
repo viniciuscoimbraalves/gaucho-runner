@@ -1,0 +1,25 @@
+# Guia interno para agentes de IA.
+# Fica só na máquina: este repositório é público e o arquivo não deve subir.
+AGENTS.md
+
+# Configurações locais de editor (podem conter caminhos e dados da máquina)
+.vscode/
+.idea/
+*.code-workspace
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Cópias temporárias, backups e logs locais
+*.bak
+*.tmp
+*.log
+*.zip
+
+# Credenciais e variáveis de ambiente (nunca versionar)
+.env
+.env.*
+*.pem
+*.key
